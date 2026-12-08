@@ -26,7 +26,7 @@
   <!-- На Windows демон — служба: диспетчер служб ждёт ответа на старт и стоп и снимает
        процесс, который не отвечает. ServiceBase — пакет Microsoft, на Linux не загружается. -->
   <ItemGroup>
-    <PackageReference Include="System.ServiceProcess.ServiceController" Version="10.0.14" />
+    <PackageReference Include="System.ServiceProcess.ServiceController" Version="10.0.15" />
   </ItemGroup>
 
   <PropertyGroup>
